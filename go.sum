@@ -1226,8 +1226,8 @@ knative.dev/pkg v0.0.0-20261130212613-b55b570322fe h1:bShNw4pLUDGBpU4EoclIptbW4m
 knative.dev/pkg v0.0.0-20261130212613-b55b570322fe/go.mod h1:UIslO5VvIXlfxH0xs8mF63qE9oPYgzei7ZnRijpmULs=
 knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa h1:4Tz7mdtoyMvvdnpGiSO63iGbQ6/e0e3RFh3MBhsJHC8=
 knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa/go.mod h1:4va6ioEDutSF7ZQwH7fYC4dUZSoeVXMU3S/WW5YrjdM=
-knative.dev/serving v0.51.1-0.20261201223814-418a2f78ac35 h1:DtPQFRKCfNbXHhVbXphpI7/sBFcKJHV+rJAJc+Gi76s=
-knative.dev/serving v0.51.1-0.20261201223814-418a2f78ac35/go.mod h1:Dk2UgXqdjD6qnNkkvV0XOMfqf7OacBeFwG8jsvKNBP8=
+knative.dev/serving v0.51.1-0.20261213143039-2d1171e63658 h1:Emde4Uy+ZbZKTRm8Jzsjrm25+7QLOCI4SWDvJ3IYgqE=
+knative.dev/serving v0.51.1-0.20261213143039-2d1171e63658/go.mod h1:Dk2UgXqdjD6qnNkkvV0XOMfqf7OacBeFwG8jsvKNBP8=
 rsc.io/binaryregexp v0.2.0/go.mod h1:qTv7/COck+e2FymRvadv62gMdZztPaShugOCi3I+8D8=
 rsc.io/quote/v3 v3.1.0/go.mod h1:yEA65RcK8LyAZtP9Kv3t0HmxON59tX3rD+tICJqUlj0=
 rsc.io/sampler v1.3.0/go.mod h1:T1hPZKmBbMNahiBKFy5HrXp6adAjACjK9JXDnKaTXpA=
