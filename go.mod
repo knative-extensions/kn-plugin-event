@@ -30,7 +30,7 @@ require (
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
 	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
-	knative.dev/serving v0.51.1-0.20261201223814-418a2f78ac35
+	knative.dev/serving v0.51.1-0.20261213143039-2d1171e63658
 	sigs.k8s.io/yaml v1.6.0
 )
 
