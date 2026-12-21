@@ -22,15 +22,15 @@ require (
 	go.uber.org/zap v1.28.0
 	gopkg.in/yaml.v2 v2.4.0
 	gotest.tools/v3 v3.5.2
-	k8s.io/api v0.36.7
-	k8s.io/apimachinery v0.36.7
-	k8s.io/client-go v0.36.7
+	k8s.io/api v0.36.8
+	k8s.io/apimachinery v0.36.8
+	k8s.io/client-go v0.36.8
 	knative.dev/client/pkg v0.0.0-20261110135620-8f0ac119c59f
 	knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
+	knative.dev/pkg v0.0.0-20261220170905-5c420018d910
 	knative.dev/reconciler-test v0.0.0-20261203004814-0cda05aa29aa
-	knative.dev/serving v0.51.1-0.20261213143039-2d1171e63658
+	knative.dev/serving v0.51.1-0.20261219013803-046c47ca9655
 	sigs.k8s.io/yaml v1.6.0
 )
 
@@ -155,12 +155,12 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.14.0 // indirect
 	gomodules.xyz/jsonpatch/v2 v2.5.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260928230214-8a89bd6388cc // indirect
@@ -170,8 +170,8 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-	k8s.io/apiextensions-apiserver v0.36.7 // indirect
-	k8s.io/apiserver v0.36.7 // indirect
+	k8s.io/apiextensions-apiserver v0.36.8 // indirect
+	k8s.io/apiserver v0.36.8 // indirect
 	k8s.io/cli-runtime v0.34.1 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a // indirect
